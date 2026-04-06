@@ -2,9 +2,8 @@
 
 <p align="center">
   <!-- LOGO PLACEHOLDER -->
-  <img src="assets/images/logo.png" alt="MarketMate Logo" width="180" />
+  <img src="assets/images/icon.png" alt="MarketMate Logo" width="180" />
   <br/>
-  <em>[ Replace with your actual logo — recommended size: 512×512px PNG with transparent background ]</em>
 </p>
 
 <p align="center">
@@ -25,11 +24,6 @@
   &nbsp;&nbsp;&nbsp;
   <!-- SCREENSHOT 3 PLACEHOLDER -->
   <img src="assets/screenshots/sell_item.png" alt="Sell Item" width="220"/>
-</p>
-
-<p align="center">
-  <em>[ Replace the above with screenshots from your running emulator or device ]</em><br/>
-  <sub>Tip: Run the app → take emulator screenshots → save to <code>assets/screenshots/</code></sub>
 </p>
 
 ---
@@ -141,11 +135,7 @@ CREATE TABLE items (
 
 ---
 
-## 👥 Team / Author
-
-| Name | Role |
-|---|---|
-| Your Name | Developer |
+## 👥 Creators
 
 *This project was built as a class presentation demo.*
 
